@@ -1,3 +1,4 @@
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 # Scripts do "Pedidos de Oração"
 
 Este repositório contém scripts para lidar com as respostas anonimizadas pelo @HonestaBot, no telegram. A princípio, as mensagens dele vem com caracteres desformatados, e os scripts foram criados para facilitar o processo de leitura e postagem das intenções de orações.
